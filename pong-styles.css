@@ -13,9 +13,6 @@ body {
   border: 5px solid black;
   left: 0;
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate (-50%, -50%);
   background-image: url("light-at-the-end-of-the-tunnel-malcolm-howard.jpg");
   background-size: cover;
 }
@@ -80,7 +77,7 @@ body {
 .ball {
   width: 15px;
   height: 15px;
-  background-color: yellow;
+  background-color: white;
   border-radius: 10px;
   position: absolute;
   left: 50px;
@@ -91,7 +88,7 @@ body {
   display: block;
   position: absolute;
   font-family: Arial, Helvetica, sans-serif;
-  color: red;
+  color: white;
   top: 0;
 }
 
