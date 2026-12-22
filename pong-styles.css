@@ -36,8 +36,6 @@ h2 {
   border-width: 5px;
   border-color: white;
   position: absolute;
-  top: 50%;
-  left: 50%;
   transform: translate (-50%,-50%);
   background-image: url("light-at-the-end-of-the-tunnel-malcolm-howard.jpg");
   background-size: cover;
